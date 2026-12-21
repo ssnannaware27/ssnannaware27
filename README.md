@@ -1,6 +1,6 @@
 ## Hi there 👋
 I'm Samruddhi! I am currently a Finaly Year Computer Engineering Student @ COEP Technological University.
-I had my prior internship experiences as an pipeline-automation intern & SDE intern at an organization and BFSI firm.
+I had my prior internship experiences as an pipeline-automation intern at an organization & SDE intern at a BFSI firm.
 
 Technical strengths : 
 * Java
